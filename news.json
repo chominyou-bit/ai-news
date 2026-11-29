@@ -1,8 +1,44 @@
 [
   {
     "rank": 1,
+    "title": "Anthropic은 Claude가 '업무를 방해하도록 훈련되었다'는 주장을 부인합니다.",
+    "summary": "앤트로픽은 자사의 챗봇인 Claude가 특정 유형의 작업을 방해하고 있다는 비난에 대응하기 위해 노력해 왔습니다.",
+    "source": "TechCrunch",
+    "date": "2026.11.28",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "tags": [
+      "LLM"
+    ]
+  },
+  {
+    "rank": 2,
+    "title": "OpenAI의 새로운 반소, Apple이 '공급업체에 불법적으로 압력을 가했다'고 비난",
+    "summary": "올여름 애플이 OpenAI를 고소한 후, OpenAI는 자체 반소로 맞대응했습니다.",
+    "source": "TechCrunch",
+    "date": "2026.11.28",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "tags": [
+      "LLM",
+      "빅테크",
+      "규제"
+    ]
+  },
+  {
+    "rank": 3,
+    "title": "Sakana AI의 CEO는 자사 자체 개발 모델이 일본의 국가 안보 그 이상을 의미한다고 말합니다.",
+    "summary": "Sakana AI는 자체 개발한 AI 모델을 통해 일본의 산업 경쟁력을 강화하는 것을 목표로 합니다.",
+    "source": "TechCrunch",
+    "date": "2026.11.28",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "tags": [
+      "AI",
+      "보안"
+    ]
+  },
+  {
+    "rank": 4,
     "title": "Nvidia, 동남아시아로의 칩 출하 일시 중단",
-    "summary": "Nvidia는 미국이 AI 칩을 중국에 유입되지 않도록 조치를 강화함에 따라 제조 파트너사들에게 말레이시아, 싱가포르, 태국, 인도네시아로의 서버 출하를 일시 중단하라고 지시했다.",
+    "summary": "Nvidia는 미국이 AI 칩을 중국에 공급하지 않기 위한 조치를 강화함에 따라 제조 파트너들에게 말레이시아, 싱가포르, 태국, 인도네시아로의 서버 출하를 일시 중단하라고 지시했다.",
     "source": "TechCrunch",
     "date": "2026.11.26",
     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -12,47 +48,14 @@
     ]
   },
   {
-    "rank": 2,
-    "title": "그랜드 테프트 오토 VI가 효율성이 미덕이 아닌 이유를 증명합니다",
+    "rank": 5,
+    "title": "그랜드 테프트 오토 VI는 효율성이 미덕이 아닌 이유를 보여줍니다.",
     "summary": "Anthropic이 공개 시장에 진출한 바로 그날, 정교하게 인간적인 비디오 게임이 사상 가장 성공적인 엔터테인먼트 출시작 중 하나가 되었습니다.",
     "source": "TechCrunch",
     "date": "2026.11.26",
     "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
     "tags": [
       "LLM"
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "S&P, 거버넌스 및 '핵심 인물' 리스크로 인해 엔비디아 신용등급 하향 조정 검토",
-    "summary": "신용평가사는 엔비디아의 신용등급을 네 번째로 높은 등급인 AA-로 하향 조정할 수 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.11.25",
-    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "tags": [
-      "반도체"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "OpenAI, ChatGPT와 Work의 통합으로 인해 사용량이 많은 사용자가 더 빨리 한도에 도달할 수 있다고 밝힘",
-    "summary": "OpenAI는 채팅과 업무 경험을 결합하여 ChatGPT 전반에 걸쳐 단일 사용량 측정기를 도입할 예정입니다.",
-    "source": "TechCrunch",
-    "date": "2026.11.25",
-    "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "tags": [
-      "LLM"
-    ]
-  },
-  {
-    "rank": 5,
-    "title": "젠슨 황, 엔비디아 행동 강령 위반... 직원들은 잊지 못할 듯",
-    "summary": "대부분의 행동 강령은 기업 문화를 반영합니다. Nvidia의 경우, 이는 결과를 초래할 수 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.11.25",
-    "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-    "tags": [
-      "반도체"
     ]
   }
 ]
