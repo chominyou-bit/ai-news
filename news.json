@@ -1,58 +1,56 @@
 [
   {
     "rank": 1,
-    "title": "Nvidia CEO 젠슨 황의 신뢰도가 상원에서 타격을 받다",
-    "summary": "양당의 상원 의원들은 젠슨 황 엔비디아 CEO의 신뢰성에 의문을 제기하며 중국으로의 칩 밀수, 트럼프와의 관계, 전 메가스피드(Megaspeed) 임원과의 불륜에 대해 추궁했습니다.",
+    "title": "새로운 SEC 신고서에서 엔비디아는 황 CEO에 대한 조사가 계속되는 가운데 자사 경영진을 비난했습니다.",
+    "summary": "분기 보고서가 늦어진 이유를 설명하면서, 이 회사는 '최고 경영진의 태도'에 문제가 있다고 지적했습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.04",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "date": "2026.12.05",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "tags": [
       "반도체"
     ]
   },
   {
     "rank": 2,
-    "title": "워렌 의원, \"젠슨 황이 의회에 거짓말을 했으며 기소되어야 한다\"고 주장",
-    "summary": "상원 은행위원회의 최고 민주당 의원은 황 전 이사를 형사 기소 가능성을 염두에 두고 법무부에 회부하는 문제에 대해 동료 의원들과 논의하겠다고 밝혔습니다.",
+    "title": "OpenAI의 연간 매출액은 500억 달러에 달하는 것으로 알려져 있습니다.",
+    "summary": "매출은 분기 동안 정체된 것으로 알려졌지만, 회사 측은 두 개의 새로운 프론티어 모델에서 청구 문제가 있었으며 광고 매출이 개선될 수 있다고 밝혔습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.04",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "date": "2026.12.05",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "tags": [
-      "규제"
+      "LLM"
     ]
   },
   {
     "rank": 3,
-    "title": "바이브 코딩 스타트업은 성장을 위해 광고를 찾지만 스팸 위험이 도사리고 있습니다.",
-    "summary": "Google의 지원을 받는 Emergent와 실리콘밸리 스타트업 Replit은 사용자가 고객을 유치할 수 있도록 AI 코딩 플랫폼에 Google Ads를 통합하고 있습니다.",
+    "title": "TSMC, 모두가 칩을 갈망하고 있기 때문에 애리조나 공장에 1,000억 달러를 추가 투자",
+    "summary": "칩이 필요하신가요? TSMC는 새로운 애리조나 칩 공장에 1,000억 달러를 추가로 투자할 예정입니다.",
     "source": "TechCrunch",
-    "date": "2026.12.03",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "date": "2026.12.04",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
     "tags": [
-      "AI",
-      "빅테크",
-      "스타트업"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "AI에서 가장 중요한 지표는 아직 빨간색으로 변하지 않았습니다.",
-    "summary": "컴퓨팅 시장이 엔비디아의 상황을 평가하는 동안, 면밀히 주시되고 있는 GPU 대여 가격은 안정세를 유지하고 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.03",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "tags": [
-      "AI",
       "반도체"
     ]
   },
   {
-    "rank": 5,
-    "title": "엔비디아의 젠슨 황 CEO, 칩 밀수 사태의 원인으로 공급망 '유출' 지목",
-    "summary": "엔비디아의 젠슨 황 CEO는 목요일 상원 청문회에서 고객이 칩을 판매할 경우 칩을 안정적으로 추적할 수 없다고 증언했습니다.",
+    "rank": 4,
+    "title": "OpenAI가 독립 평가자들의 활동을 제한하고 있다고 Apollo Research 임원이 밝혔습니다.",
+    "summary": "OpenAI의 독립 평가자 실험실 호스팅 시범 운영이 이미 불만을 야기하고 있습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.03",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "date": "2026.12.04",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "tags": [
+      "LLM",
+      "연구"
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "젠슨 황의 증언으로 엔비디아의 사태가 훨씬 더 커졌습니다.",
+    "summary": "젠슨 황은 칩 밀수 사건을 종결시키기 위해 국회 의사당으로 향했지만, 결과는 정반대였습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.04",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
     "tags": [
       "반도체"
     ]
