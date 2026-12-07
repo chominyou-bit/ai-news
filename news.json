@@ -1,8 +1,54 @@
 [
   {
     "rank": 1,
-    "title": "OpenAI와 Anthropic, 새로 발견된 암호화 취약점이 '즉각적인 위협은 아니다'라고 밝힘",
-    "summary": "OpenAI와 Anthropic은 최근 연구에 대해 논의하는 공동 성명을 발표했는데, 이 연구는 연방 보안 기관의 경고를 촉발한 것으로 보입니다.",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "source": "TechCrunch",
+    "date": "2026.12.06",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "tags": [
+      "AI",
+      "스타트업"
+    ]
+  },
+  {
+    "rank": 2,
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "summary": "This was probably inevitable.",
+    "source": "TechCrunch",
+    "date": "2026.12.06",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "tags": [
+      "테크"
+    ]
+  },
+  {
+    "rank": 3,
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "source": "TechCrunch",
+    "date": "2026.12.06",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "tags": [
+      "반도체"
+    ]
+  },
+  {
+    "rank": 4,
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "source": "TechCrunch",
+    "date": "2026.12.06",
+    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "tags": [
+      "AI",
+      "스타트업"
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
     "source": "TechCrunch",
     "date": "2026.12.05",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -10,51 +56,6 @@
       "LLM",
       "보안",
       "연구"
-    ]
-  },
-  {
-    "rank": 2,
-    "title": "YouTube, '완전 AI' 트랙의 구독료 지급 중단 발표",
-    "summary": "YouTube는 AI가 생성한 음악을 삭제하거나 수익 창출을 완전히 차단하지는 않았습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.05",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "tags": [
-      "테크"
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "젠슨 황은 기억하지 못합니다.",
-    "summary": "Nvidia의 CEO인 젠슨 황은 비공개 의회 증언에서 \"기억나지 않는다\"고 138번, \"모른다\"고 122번 말했습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.05",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "tags": [
-      "반도체",
-      "규제"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "새로운 SEC 신고서에서 엔비디아는 황 CEO에 대한 조사가 계속되는 가운데 자사 경영진을 비난했습니다.",
-    "summary": "분기 보고서가 늦은 이유를 설명하면서, 이 회사는 \"최고 경영진의 태도\"에 문제가 있다고 지적했습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.05",
-    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "tags": [
-      "반도체"
-    ]
-  },
-  {
-    "rank": 5,
-    "title": "OpenAI의 연간 매출액은 500억 달러에 달하는 것으로 알려져 있습니다.",
-    "summary": "매출은 분기 동안 정체된 것으로 알려졌지만, 회사 측은 두 개의 새로운 프론티어 모델에 청구 문제가 있었으며 광고 매출이 개선될 수 있다고 밝혔습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.05",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "tags": [
-      "LLM"
     ]
   }
 ]
