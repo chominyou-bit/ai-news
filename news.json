@@ -1,61 +1,59 @@
 [
   {
     "rank": 1,
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "title": "Instinct와 DoorDash가 협력하여 상담원 주도 배달 서비스 제공",
+    "summary": "AI가 대신 부리토를 주문해 주기를 원하시나요? Instinct와 DoorDash의 새로운 파트너십은 음식 배달에 새로운 수준의 자동화를 가져올 것으로 예상됩니다.",
     "source": "TechCrunch",
-    "date": "2026.12.06",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "date": "2026.12.07",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
     "tags": [
-      "AI",
-      "스타트업"
+      "AI"
     ]
   },
   {
     "rank": 2,
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "summary": "This was probably inevitable.",
+    "title": "Nvidia의 중국 규제 당국과의 비밀 거래가 중국 AI 연구소의 따라잡기에 도움을 주었습니다.",
+    "summary": "DeepSeek은 2024년에 최첨단 LLM을 훈련시키기 위해 Nvidia와 중국 정부 간의 비밀 계약에 따른 기술을 사용했다고 밝혔습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.06",
-    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "date": "2026.12.07",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
     "tags": [
-      "테크"
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-    "source": "TechCrunch",
-    "date": "2026.12.06",
-    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "tags": [
+      "AI",
       "반도체"
     ]
   },
   {
-    "rank": 4,
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "rank": 3,
+    "title": "Suno, 새로운 레이블로 AI가 생성한 음악의 정의를 재정립하고자 합니다",
+    "summary": "새로운 라벨은 생성 과정에서 AI를 전혀 사용하지 않았거나 최소한으로 사용했음을 나타내지 않습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.06",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "date": "2026.12.07",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
     "tags": [
-      "AI",
-      "스타트업"
+      "AI"
+    ]
+  },
+  {
+    "rank": 4,
+    "title": "OpenAI, 학교 총격 사건 소송 기각을 시도하지만 판사가 ChatGPT 대화 비공개 요청을 거부함",
+    "summary": "OpenAI는 텀블러리지 학교 총격 사건 소송을 기각하고자 하며, 연방 판사가 ChatGPT 대화 발췌문을 비공개로 유지하려는 OpenAI의 요청을 기각한 지 며칠 만에 법적 책임을 부인하고 있습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.07",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "tags": [
+      "LLM",
+      "규제"
     ]
   },
   {
     "rank": 5,
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "title": "테슬라, SPAC 합병을 가치 평가에 대한 이견으로 취소",
+    "summary": "테슬라는 또한 합병을 처리하기 위해 구성된 특별 위원회를 해산한다고 밝혔습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.05",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "date": "2026.12.07",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
     "tags": [
-      "LLM",
-      "보안",
-      "연구"
+      "빅테크"
     ]
   }
 ]
