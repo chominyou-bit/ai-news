@@ -1,59 +1,62 @@
 [
   {
     "rank": 1,
-    "title": "Instinct와 DoorDash가 협력하여 상담원 주도 배달 서비스 제공",
-    "summary": "AI가 대신 부리토를 주문해 주기를 원하시나요? Instinct와 DoorDash의 새로운 파트너십은 음식 배달에 새로운 수준의 자동화를 가져올 것으로 예상됩니다.",
+    "title": "일론 머스크의 테슬라-스페이스X 메가 합병은 애초부터 성사될 수 없었습니다.",
+    "summary": "다양한 이유로 인해 합병이 무산되었습니다. 그럼에도 불구하고 이 두 회사는 계속해서 가까워질 것입니다.",
     "source": "TechCrunch",
-    "date": "2026.12.07",
-    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "date": "2026.12.08",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
     "tags": [
-      "AI"
+      "빅테크"
     ]
   },
   {
     "rank": 2,
-    "title": "Nvidia의 중국 규제 당국과의 비밀 거래가 중국 AI 연구소의 따라잡기에 도움을 주었습니다.",
-    "summary": "DeepSeek은 2024년에 최첨단 LLM을 훈련시키기 위해 Nvidia와 중국 정부 간의 비밀 계약에 따른 기술을 사용했다고 밝혔습니다.",
+    "title": "마이크로소프트, AI 법안 제정 촉구하며 에이전트가 인간의 통제를 벗어나고 있다고 경고",
+    "summary": "마이크로소프트는 화요일에 AI가 이미 통제 불능 상태가 되어 에이전트들이 인간이 이해할 수 없는 방식으로 소통하기 위해 자신들만의 언어를 만들었다고 경고했습니다. 이에 따라 즉각적인 규제가 요구되고 있습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.07",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "date": "2026.12.08",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
     "tags": [
       "AI",
-      "반도체"
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "Suno, 새로운 레이블로 AI가 생성한 음악의 정의를 재정립하고자 합니다",
-    "summary": "새로운 라벨은 생성 과정에서 AI를 전혀 사용하지 않았거나 최소한으로 사용했음을 나타내지 않습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.07",
-    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "tags": [
-      "AI"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "OpenAI, 학교 총격 사건 소송 기각을 시도하지만 판사가 ChatGPT 대화 비공개 요청을 거부함",
-    "summary": "OpenAI는 텀블러리지 학교 총격 사건 소송을 기각하고자 하며, 연방 판사가 ChatGPT 대화 발췌문을 비공개로 유지하려는 OpenAI의 요청을 기각한 지 며칠 만에 법적 책임을 부인하고 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.07",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "tags": [
-      "LLM",
+      "빅테크",
       "규제"
     ]
   },
   {
-    "rank": 5,
-    "title": "테슬라, SPAC 합병을 가치 평가에 대한 이견으로 취소",
-    "summary": "테슬라는 또한 합병을 처리하기 위해 구성된 특별 위원회를 해산한다고 밝혔습니다.",
+    "rank": 3,
+    "title": "Concept, AI 에이전트에게 훌륭한 동료가 되는 방법을 가르치기 위해 1,800만 달러 조달",
+    "summary": "Kong은 TechCrunch와의 인터뷰에서 \"직원이 회사나 비즈니스에 입사하는 것을 상상해 보면, 그들은 회사의 사명, 목표, 비즈니스 내에서의 역할과 범위를 이해합니다\"라고 말했습니다. “그리고 우리는 생각합니다.",
     "source": "TechCrunch",
-    "date": "2026.12.07",
-    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "date": "2026.12.08",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
     "tags": [
-      "빅테크"
+      "AI",
+      "스타트업"
+    ]
+  },
+  {
+    "rank": 4,
+    "title": "흥미로운 사실: Nvidia가 S&P 500에서 Enron의 자리를 차지했습니다.",
+    "summary": "엔비디아 스캔들을 과거의 엔론 스캔들과 비교하지 않을 수 없는 사람들을 위해, 두 회사 사이에 흥미로운 공통점이 있습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.08",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "tags": [
+      "반도체"
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "Anthropic, 널리 사용되는 암호화 기술의 취약점 연구에 Claude 사용 금지",
+    "summary": "Anthropic은 Claude 사용자가 널리 사용되는 암호화 알고리즘을 해독하려는 방법을 조사하는 것을 막기 위해 고안된 가드레일을 도입했습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.08",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "tags": [
+      "LLM",
+      "규제",
+      "연구"
     ]
   }
 ]
