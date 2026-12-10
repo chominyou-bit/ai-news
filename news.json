@@ -1,62 +1,57 @@
 [
   {
     "rank": 1,
-    "title": "일론 머스크의 테슬라-스페이스X 메가 합병은 애초부터 성사될 수 없었습니다.",
-    "summary": "다양한 이유로 인해 합병이 무산되었습니다. 그럼에도 불구하고 이 두 회사는 계속해서 가까워질 것입니다.",
+    "title": "Palantir 출신들이 AI 코딩 도구의 사각지대에 베팅하여 13억 5천만 달러의 기업 가치를 달성하다",
+    "summary": "Conduct의 기업 가치는 6개월도 채 안 되는 기간에 4.5배 급증했습니다. 이는 투자자들이 기업을 위한 AI 기반 소프트웨어 현대화에 대한 투자를 두 배로 늘렸기 때문입니다.",
     "source": "TechCrunch",
-    "date": "2026.12.08",
-    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "date": "2026.12.10",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
     "tags": [
-      "빅테크"
+      "AI"
     ]
   },
   {
     "rank": 2,
-    "title": "마이크로소프트, AI 법안 제정 촉구하며 에이전트가 인간의 통제를 벗어나고 있다고 경고",
-    "summary": "마이크로소프트는 화요일에 AI가 이미 통제 불능 상태가 되어 에이전트들이 인간이 이해할 수 없는 방식으로 소통하기 위해 자신들만의 언어를 만들었다고 경고했습니다. 이에 따라 즉각적인 규제가 요구되고 있습니다.",
+    "title": "칼 페이는 AI 웨어러블 기기 분야에서 도전자를 넘어설 계획은 없다고 말합니다.",
+    "summary": "페이 CEO는 Nothing이 아직 프로세스 측면에서 AI 네이티브 기업이 아니며, 더 빠르게 전환되기를 바란다고 말했습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.08",
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "date": "2026.12.10",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
     "tags": [
-      "AI",
-      "빅테크",
-      "규제"
+      "AI"
     ]
   },
   {
     "rank": 3,
-    "title": "Concept, AI 에이전트에게 훌륭한 동료가 되는 방법을 가르치기 위해 1,800만 달러 조달",
-    "summary": "Kong은 TechCrunch와의 인터뷰에서 \"직원이 회사나 비즈니스에 입사하는 것을 상상해 보면, 그들은 회사의 사명, 목표, 비즈니스 내에서의 역할과 범위를 이해합니다\"라고 말했습니다. “그리고 우리는 생각합니다.",
+    "title": "Nvidia가 비즈니스 문제에 대한 새로운 경고를 대거 발표했습니다.",
+    "summary": "Nvidia의 공식 10-Q는 수출 규정 준수부터 중국 판매, 네오클라우드 문제에 이르기까지 비즈니스 문제에 대한 경고와 인정으로 가득 차 있었습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.08",
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "tags": [
-      "AI",
-      "스타트업"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "흥미로운 사실: Nvidia가 S&P 500에서 Enron의 자리를 차지했습니다.",
-    "summary": "엔비디아 스캔들을 과거의 엔론 스캔들과 비교하지 않을 수 없는 사람들을 위해, 두 회사 사이에 흥미로운 공통점이 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.08",
-    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "date": "2026.12.10",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
     "tags": [
       "반도체"
     ]
   },
   {
-    "rank": 5,
-    "title": "Anthropic, 널리 사용되는 암호화 기술의 취약점 연구에 Claude 사용 금지",
-    "summary": "Anthropic은 Claude 사용자가 널리 사용되는 암호화 알고리즘을 해독하려는 방법을 조사하는 것을 막기 위해 고안된 가드레일을 도입했습니다.",
+    "rank": 4,
+    "title": "X의 전 제품 책임자가 Foil이라는 신뢰 인프라 스타트업을 설립했습니다.",
+    "summary": "새로운 스타트업이 기업이 좋은 봇과 나쁜 봇을 구별할 수 있도록 돕고자 합니다. 에이전트가 디지털 생활의 흐름에 점점 더 많이 통합되고 있기 때문입니다.",
     "source": "TechCrunch",
-    "date": "2026.12.08",
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "date": "2026.12.09",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
     "tags": [
-      "LLM",
-      "규제",
-      "연구"
+      "스타트업"
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "AI 신약 개발 스타트업 Valkai, Sequoia, Index, a16z의 투자 유치 후 기업 가치 15억 달러 달성",
+    "summary": "29세의 비그네시 라젠드란(Vignesh Rajendran)이 운영하는 스타트업인 발카이(Valkai)는 수요일에 시리즈 B 투자 유치를 발표했으며, 이에 따라 설립된 지 2년이 채 안 된 이 회사의 기업 가치는 15억 달러에 달합니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.09",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "tags": [
+      "스타트업"
     ]
   }
 ]
