@@ -1,8 +1,44 @@
 [
   {
     "rank": 1,
+    "title": "Google이 데이터 라벨링 스타트업 Mercor와의 협업을 일시 중단했을 수 있습니다.",
+    "summary": "이 소식은 Mercor의 중국 사업에 대한 비난과는 명백히 관련이 없는 것으로 보입니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.12",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "tags": [
+      "빅테크",
+      "스타트업"
+    ]
+  },
+  {
+    "rank": 2,
+    "title": "OpenAI와 Anthropic의 전직 안전 담당 내부자들이 전직 고용주를 통제하기 위해 입법자에게 도움을 요청하다",
+    "summary": "OpenAI와 Anthropic의 전 안전 담당 직원들은 실험실 내 경쟁 압력이 AI 안전을 보장하기 위한 노력을 저해했다는 우려를 이유로 최첨단 AI 개발을 늦추기 위한 입법을 추진하고 있습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.12",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "tags": [
+      "AI",
+      "LLM",
+      "규제"
+    ]
+  },
+  {
+    "rank": 3,
+    "title": "OpenAI, 매출 급감한 것으로 알려져",
+    "summary": "OpenAI는 11월에 대부분의 매출 목표를 달성하지 못한 것으로 알려졌습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.12",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "tags": [
+      "LLM"
+    ]
+  },
+  {
+    "rank": 4,
     "title": "Zoox 공동 창업자의 최신 프로젝트는 형태를 변형하는 배달 로봇입니다.",
-    "summary": "팀 켄틀리-클레이(Tim Kentley-Klay)가 공동 창립한 회사인 하이프랩스(Hyprlabs)는 고객의 배달비를 없애는 비즈니스 모델을 추구하고 있다고 밝혔습니다.",
+    "summary": "팀 켄틀리-클레이(Tim Kentley-Klay)가 공동 창립한 회사인 하이프랩스(Hyprlabs)는 고객의 배달비를 없애는 비즈니스 모델에 전념하고 있다고 말합니다.",
     "source": "TechCrunch",
     "date": "2026.12.12",
     "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -11,47 +47,13 @@
     ]
   },
   {
-    "rank": 2,
+    "rank": 5,
     "title": "이제 VMware에서 지원 문서에 액세스하려면 '권한이 확인된 로그인'이 필요합니다.",
     "summary": "브로드컴은 Ars에 \"플랫폼 보안\"이 강화될 것이라고 밝혔습니다.",
     "source": "Ars Technica",
     "date": "2026.12.11",
     "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
     "tags": [
-      "보안"
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "SpaceX가 데이터 센터 주변에 64피트 높이의 벽을 건설하고 있습니다. 이로써 민원이 사라질까요?",
-    "summary": "SpaceX의 콜로서스 데이터 센터는 소음 공해라는 소송의 대상이 되었습니다. 벽을 세우면 문제가 해결될까요?",
-    "source": "TechCrunch",
-    "date": "2026.12.11",
-    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "tags": [
-      "규제"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "SpaceX에서 영감을 받은 히트 펌프 스타트업, 데이터 센터 냉각을 위해 3억 2천만 달러 조달",
-    "summary": "Karman은 1,000만 와트의 열을 이동시킬 수 있는 자사의 HPU가 10% 적은 전력을 사용하면서도 기존 칠러 5대를 대체할 수 있다고 주장합니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.11",
-    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "tags": [
-      "스타트업"
-    ]
-  },
-  {
-    "rank": 5,
-    "title": "섹스, 마약, 보안 허가: AI 국유화의 문제점",
-    "summary": "미국 정부 관계자들은 AI의 '소프트 내셔널라이제이션'을 모색하고 있지만, 외국 시민권, 마약 사용, 비전통적인 라이프스타일은 실리콘밸리에서 가장 인기 있는 인재 중 일부의 보안 허가를 복잡하게 만들 수 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.11",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "tags": [
-      "AI",
       "보안"
     ]
   }
