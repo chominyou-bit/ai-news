@@ -1,60 +1,60 @@
 [
   {
     "rank": 1,
-    "title": "Google이 데이터 라벨링 스타트업 Mercor와의 협업을 일시 중단했을 수 있습니다.",
-    "summary": "이 소식은 Mercor의 중국 사업에 대한 비난과는 명백히 관련이 없는 것으로 보입니다.",
+    "title": "2027년, 애플은 스마트 안경과 수많은 아이폰을 출시할 수 있습니다.",
+    "summary": "애플은 iPhone 출시 20주년을 맞아 다양한 신제품을 선보일 예정입니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.13",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "tags": [
+      "빅테크"
+    ]
+  },
+  {
+    "rank": 2,
+    "title": "Claude 사용자들이 가장 많이 요청하는 사항은 AI 안전성입니다.",
+    "summary": "Anthropic은 490,074명의 Claude 및 Claude Code 사용자에게 AI가 자신의 삶에 어떤 영향을 미쳤는지, 그리고 회사에 무엇을 원하는지 물었습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.13",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "tags": [
+      "AI",
+      "LLM"
+    ]
+  },
+  {
+    "rank": 3,
+    "title": "인터넷에 떠도는 AI 바이킹 슬롭에는 더 많은 것이 있습니다.",
+    "summary": "이러한 동영상은 극우 정치 운동 주변에 맴도는 바이킹에서 영감을 받은 이미지를 반영합니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.13",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "tags": [
+      "AI"
+    ]
+  },
+  {
+    "rank": 4,
+    "title": "연구원들이 테트리스와 같은 비디오 게임이 AI 사이버 공격을 방해할 수 있다는 사실을 발견했습니다.",
+    "summary": "연구원들이 AI 기반 사이버 공격의 증가하는 위협에 맞서 싸우는 데 도움이 될 수 있는 이례적인 도구를 발견했습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.13",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "tags": [
+      "AI",
+      "연구"
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "Google이 데이터 라벨링 스타트업 Mercor와의 협업을 중단했을 수 있습니다.",
+    "summary": "이 소식은 Mercor의 중국 사업에 대한 비난과는 관련이 없는 것으로 보입니다.",
     "source": "TechCrunch",
     "date": "2026.12.12",
     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
     "tags": [
       "빅테크",
       "스타트업"
-    ]
-  },
-  {
-    "rank": 2,
-    "title": "OpenAI와 Anthropic의 전직 안전 담당 내부자들이 전직 고용주를 통제하기 위해 입법자에게 도움을 요청하다",
-    "summary": "OpenAI와 Anthropic의 전 안전 담당 직원들은 실험실 내 경쟁 압력이 AI 안전을 보장하기 위한 노력을 저해했다는 우려를 이유로 최첨단 AI 개발을 늦추기 위한 입법을 추진하고 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.12",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "tags": [
-      "AI",
-      "LLM",
-      "규제"
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "OpenAI, 매출 급감한 것으로 알려져",
-    "summary": "OpenAI는 11월에 대부분의 매출 목표를 달성하지 못한 것으로 알려졌습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.12",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "tags": [
-      "LLM"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "Zoox 공동 창업자의 최신 프로젝트는 형태를 변형하는 배달 로봇입니다.",
-    "summary": "팀 켄틀리-클레이(Tim Kentley-Klay)가 공동 창립한 회사인 하이프랩스(Hyprlabs)는 고객의 배달비를 없애는 비즈니스 모델에 전념하고 있다고 말합니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.12",
-    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "tags": [
-      "로보틱스"
-    ]
-  },
-  {
-    "rank": 5,
-    "title": "이제 VMware에서 지원 문서에 액세스하려면 '권한이 확인된 로그인'이 필요합니다.",
-    "summary": "브로드컴은 Ars에 \"플랫폼 보안\"이 강화될 것이라고 밝혔습니다.",
-    "source": "Ars Technica",
-    "date": "2026.12.11",
-    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-    "tags": [
-      "보안"
     ]
   }
 ]
