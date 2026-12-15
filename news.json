@@ -1,60 +1,62 @@
 [
   {
     "rank": 1,
-    "title": "2027년, 애플은 스마트 안경과 수많은 아이폰을 출시할 수 있습니다.",
-    "summary": "애플은 iPhone 출시 20주년을 맞아 다양한 신제품을 선보일 예정입니다.",
+    "title": "Nvidia, 중국으로의 AI 칩 출하 일시 중단 보도",
+    "summary": "Nvidia는 현재 미국의 수출 통제법에 따라 이러한 칩을 판매하는 것이 기술적으로 허용됨에도 불구하고 중국으로의 여러 AI 칩 출하를 일시 중단하고 있습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.13",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "date": "2026.12.15",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
     "tags": [
-      "빅테크"
+      "AI",
+      "반도체",
+      "규제"
     ]
   },
   {
     "rank": 2,
-    "title": "Claude 사용자들이 가장 많이 요청하는 사항은 AI 안전성입니다.",
-    "summary": "Anthropic은 490,074명의 Claude 및 Claude Code 사용자에게 AI가 자신의 삶에 어떤 영향을 미쳤는지, 그리고 회사에 무엇을 원하는지 물었습니다.",
+    "title": "Freebuff, 광고가 무료 AI 도구를 지원할 수 있다는 판단 하에 1,500만 달러 조달",
+    "summary": "Y 콤비네이터(Y Combinator)의 지원을 받는 이 스타트업은 사용자 수가 100만 명이며 연간 예상 매출액이 750만 달러에 달한다고 밝혔습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.13",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "date": "2026.12.15",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
     "tags": [
       "AI",
-      "LLM"
+      "스타트업"
     ]
   },
   {
     "rank": 3,
-    "title": "인터넷에 떠도는 AI 바이킹 슬롭에는 더 많은 것이 있습니다.",
-    "summary": "이러한 동영상은 극우 정치 운동 주변에 맴도는 바이킹에서 영감을 받은 이미지를 반영합니다.",
+    "title": "영국 CMA, WhatsApp에 Instinct 차단 후 다른 AI 에이전트 허용 명령",
+    "summary": "CMA는 Meta가 조사가 계속되는 동안 WhatsApp에 경쟁사 에이전트를 허용해야 한다고 밝혔습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.13",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "date": "2026.12.15",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
     "tags": [
-      "AI"
+      "AI",
+      "빅테크"
     ]
   },
   {
     "rank": 4,
-    "title": "연구원들이 테트리스와 같은 비디오 게임이 AI 사이버 공격을 방해할 수 있다는 사실을 발견했습니다.",
-    "summary": "연구원들이 AI 기반 사이버 공격의 증가하는 위협에 맞서 싸우는 데 도움이 될 수 있는 이례적인 도구를 발견했습니다.",
+    "title": "이제 Claude에서 iOS 및 Android용 위젯을 만들 수 있습니다.",
+    "summary": "이 회사는 사용자가 위젯을 Claude에게 간단히 설명하기만 하면 Claude가 사용자를 위해 위젯을 만들어 준다고 말합니다.",
     "source": "TechCrunch",
-    "date": "2026.12.13",
-    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "date": "2026.12.15",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
     "tags": [
-      "AI",
-      "연구"
+      "LLM"
     ]
   },
   {
     "rank": 5,
-    "title": "Google이 데이터 라벨링 스타트업 Mercor와의 협업을 중단했을 수 있습니다.",
-    "summary": "이 소식은 Mercor의 중국 사업에 대한 비난과는 관련이 없는 것으로 보입니다.",
+    "title": "Neuralwatt는 새로운 발전소 없이 추론 용량을 두 배로 늘릴 수 있다고 말합니다. 그 방법은 다음과 같습니다.",
+    "summary": "Neuralwatt는 오늘날의 데이터 센터가 추가 전력 없이도 두 배의 추론을 처리할 수 있다고 주장하는 소프트웨어를 개발했습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.12",
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "date": "2026.12.15",
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
     "tags": [
-      "빅테크",
-      "스타트업"
+      "AI",
+      "규제"
     ]
   }
 ]
