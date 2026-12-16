@@ -1,62 +1,58 @@
 [
   {
     "rank": 1,
-    "title": "Nvidia, 중국으로의 AI 칩 출하 일시 중단 보도",
-    "summary": "Nvidia는 현재 미국의 수출 통제법에 따라 이러한 칩을 판매하는 것이 기술적으로 허용됨에도 불구하고 중국으로의 여러 AI 칩 출하를 일시 중단하고 있습니다.",
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "summary": "Muse app will be available only on iOS in India at launch",
     "source": "TechCrunch",
-    "date": "2026.12.15",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "date": "2026.12.16",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
     "tags": [
-      "AI",
-      "반도체",
-      "규제"
-    ]
-  },
-  {
-    "rank": 2,
-    "title": "Freebuff, 광고가 무료 AI 도구를 지원할 수 있다는 판단 하에 1,500만 달러 조달",
-    "summary": "Y 콤비네이터(Y Combinator)의 지원을 받는 이 스타트업은 사용자 수가 100만 명이며 연간 예상 매출액이 750만 달러에 달한다고 밝혔습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.15",
-    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "tags": [
-      "AI",
-      "스타트업"
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "영국 CMA, WhatsApp에 Instinct 차단 후 다른 AI 에이전트 허용 명령",
-    "summary": "CMA는 Meta가 조사가 계속되는 동안 WhatsApp에 경쟁사 에이전트를 허용해야 한다고 밝혔습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.15",
-    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "tags": [
-      "AI",
       "빅테크"
     ]
   },
   {
-    "rank": 4,
-    "title": "이제 Claude에서 iOS 및 Android용 위젯을 만들 수 있습니다.",
-    "summary": "이 회사는 사용자가 위젯을 Claude에게 간단히 설명하기만 하면 Claude가 사용자를 위해 위젯을 만들어 준다고 말합니다.",
+    "rank": 2,
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
     "source": "TechCrunch",
     "date": "2026.12.15",
-    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
     "tags": [
-      "LLM"
+      "테크"
+    ]
+  },
+  {
+    "rank": 3,
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "source": "TechCrunch",
+    "date": "2026.12.15",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "tags": [
+      "LLM",
+      "스타트업"
+    ]
+  },
+  {
+    "rank": 4,
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+    "source": "TechCrunch",
+    "date": "2026.12.15",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "tags": [
+      "반도체"
     ]
   },
   {
     "rank": 5,
-    "title": "Neuralwatt는 새로운 발전소 없이 추론 용량을 두 배로 늘릴 수 있다고 말합니다. 그 방법은 다음과 같습니다.",
-    "summary": "Neuralwatt는 오늘날의 데이터 센터가 추가 전력 없이도 두 배의 추론을 처리할 수 있다고 주장하는 소프트웨어를 개발했습니다.",
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
     "source": "TechCrunch",
     "date": "2026.12.15",
-    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
     "tags": [
-      "AI",
-      "규제"
+      "AI"
     ]
   }
 ]
