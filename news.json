@@ -1,59 +1,61 @@
 [
   {
     "rank": 1,
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "title": "a16z의 스타 마틴 카사도(Martin Casado), AI 보안 종말을 두려워하지 말아야 하는 이유에 대해 이야기하다",
+    "summary": "안드레센 호로위츠의 스타 AI 투자자인 마틴 카사도(Martin Casado)는 AI와 관련해 그를 괴롭히는 모든 것(그는 이에 대한 목록을 가지고 있습니다) 중에서 사이버 보안은 그를 두렵게 하지 않는다고 말합니다.",
     "source": "TechCrunch",
     "date": "2026.12.18",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "tags": [
-      "AI"
+      "AI",
+      "보안"
     ]
   },
   {
     "rank": 2,
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "source": "TechCrunch",
+    "title": "PBS 방송국, 50TB의 데이터에 대한 액세스 권한을 상실한 후 \"중요한 교훈\"을 얻다",
+    "summary": "나인 PBS는 클라우드 서비스 제공업체가 연락을 끊은 후 데이터에 액세스할 수 없었습니다.",
+    "source": "Ars Technica",
     "date": "2026.12.18",
-    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
     "tags": [
-      "스타트업"
+      "테크"
     ]
   },
   {
     "rank": 3,
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "title": "EFF, Google에 검색에서 AI를 끌 수 있도록 요청하고 AI 제거 확장 프로그램 출시",
+    "summary": "또한 디지털 권리 단체는 AI가 생성한 요약을 Google과 Bing에서 제거하는 무료 브라우저 확장 프로그램을 도입했습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.17",
-    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "date": "2026.12.18",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
     "tags": [
-      "규제"
+      "AI",
+      "빅테크"
     ]
   },
   {
     "rank": 4,
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "title": "앤트로픽은 AI 개발 속도를 조절하고자 합니다. 월스트리트는 가속화에 베팅하고 있습니다.",
+    "summary": "월스트리트는 AI 기업, 안전 연구원 및 입법자들이 점점 더 강력해지는 AI 모델의 개발 속도에 대한 제한을 추진하고 있음에도 불구하고 Anthropic의 매출이 1조 달러에 이를 것으로 전망하고 있습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.17",
-    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "date": "2026.12.18",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
     "tags": [
-      "스타트업",
-      "보안"
+      "AI",
+      "LLM",
+      "규제"
     ]
   },
   {
     "rank": 5,
-    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-    "source": "TechCrunch",
-    "date": "2026.12.17",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "title": "더 악랄하고 더 은밀한 결제 카드 스키밍 공격의 새로운 시대가 열리고 있습니다.",
+    "summary": "최근 몇 주 동안 100곳 이상의 사이트가 감염되었다는 보고가 잇따르고 있습니다.",
+    "source": "Ars Technica",
+    "date": "2026.12.18",
+    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
     "tags": [
-      "반도체",
-      "보안"
+      "테크"
     ]
   }
 ]
