@@ -1,6 +1,30 @@
 [
   {
     "rank": 1,
+    "title": "FAA 내부 고발자가 밝힌 바에 따르면, AI 도입으로 인해 항공 교통 관제사들이 ‘혼란스러워하고 좌절’하고 있다고 합니다.",
+    "summary": "미 연방항공청(FAA)의 한 항공교통관제사는 SMART 시스템이라는 AI 도구의 \"성급한 통합\"으로 인해 동료들이 \"혼란스럽고 답답해\" 하고 있다고 말했습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.19",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "tags": [
+      "AI"
+    ]
+  },
+  {
+    "rank": 2,
+    "title": "앤트로픽은 안전을 위해 AI 연구를 제한하고 있는 것일까요, 아니면 경쟁사를 '제압'하기 위해 그러는 것일까요?",
+    "summary": "Anthropic은 \"이 접근 방식이 인기를 끌지 못할 것으로 예상한다\"고 밝혔습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.19",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "tags": [
+      "AI",
+      "LLM",
+      "연구"
+    ]
+  },
+  {
+    "rank": 3,
     "title": "a16z의 스타 마틴 카사도(Martin Casado), AI 보안 종말을 두려워하지 말아야 하는 이유에 대해 이야기하다",
     "summary": "안드레센 호로위츠의 스타 AI 투자자인 마틴 카사도(Martin Casado)는 AI와 관련해 그를 괴롭히는 모든 것(그는 이에 대한 목록을 가지고 있습니다) 중에서 사이버 보안은 그를 두렵게 하지 않는다고 말합니다.",
     "source": "TechCrunch",
@@ -12,7 +36,7 @@
     ]
   },
   {
-    "rank": 2,
+    "rank": 4,
     "title": "PBS 방송국, 50TB의 데이터에 대한 액세스 권한을 상실한 후 \"중요한 교훈\"을 얻다",
     "summary": "나인 PBS는 클라우드 서비스 제공업체가 연락을 끊은 후 데이터에 액세스할 수 없었습니다.",
     "source": "Ars Technica",
@@ -23,8 +47,8 @@
     ]
   },
   {
-    "rank": 3,
-    "title": "EFF, Google에 검색에서 AI를 끌 수 있도록 요청하고 AI 제거 확장 프로그램 출시",
+    "rank": 5,
+    "title": "EFF, Google에 검색에서 AI 비활성화 기능을 모든 사용자에게 제공할 것을 촉구하며 AI 제거 확장 프로그램 출시",
     "summary": "또한 디지털 권리 단체는 AI가 생성한 요약을 Google과 Bing에서 제거하는 무료 브라우저 확장 프로그램을 도입했습니다.",
     "source": "TechCrunch",
     "date": "2026.12.18",
@@ -32,30 +56,6 @@
     "tags": [
       "AI",
       "빅테크"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "앤트로픽은 AI 개발 속도를 조절하고자 합니다. 월스트리트는 가속화에 베팅하고 있습니다.",
-    "summary": "월스트리트는 AI 기업, 안전 연구원 및 입법자들이 점점 더 강력해지는 AI 모델의 개발 속도에 대한 제한을 추진하고 있음에도 불구하고 Anthropic의 매출이 1조 달러에 이를 것으로 전망하고 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.18",
-    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "tags": [
-      "AI",
-      "LLM",
-      "규제"
-    ]
-  },
-  {
-    "rank": 5,
-    "title": "더 악랄하고 더 은밀한 결제 카드 스키밍 공격의 새로운 시대가 열리고 있습니다.",
-    "summary": "최근 몇 주 동안 100곳 이상의 사이트가 감염되었다는 보고가 잇따르고 있습니다.",
-    "source": "Ars Technica",
-    "date": "2026.12.18",
-    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-    "tags": [
-      "테크"
     ]
   }
 ]
