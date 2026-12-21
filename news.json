@@ -1,61 +1,57 @@
 [
   {
     "rank": 1,
-    "title": "FAA 내부 고발자가 밝힌 바에 따르면, AI 도입으로 인해 항공 교통 관제사들이 ‘혼란스러워하고 좌절’하고 있다고 합니다.",
-    "summary": "미 연방항공청(FAA)의 한 항공교통관제사는 SMART 시스템이라는 AI 도구의 \"성급한 통합\"으로 인해 동료들이 \"혼란스럽고 답답해\" 하고 있다고 말했습니다.",
+    "title": "인도에서는 AI의 도움으로 점성술 앱이 데이트 앱을 제쳤습니다.",
+    "summary": "인도에서 점성술 앱 다운로드는 1월부터 11월까지 전년 대비 100% 이상 증가한 반면, 데이팅 앱 다운로드는 15% 감소했습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.19",
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "date": "2026.12.21",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "tags": [
       "AI"
     ]
   },
   {
     "rank": 2,
-    "title": "앤트로픽은 안전을 위해 AI 연구를 제한하고 있는 것일까요, 아니면 경쟁사를 '제압'하기 위해 그러는 것일까요?",
-    "summary": "Anthropic은 \"이 접근 방식이 인기를 끌지 못할 것으로 예상한다\"고 밝혔습니다.",
+    "title": "'듄' 감독, \"영화에 AI는 없다\"고 밝혀",
+    "summary": "\"인간의 창의성을 대체한다면 문제가 되겠죠.\"",
     "source": "TechCrunch",
-    "date": "2026.12.19",
-    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "date": "2026.12.20",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
     "tags": [
-      "AI",
-      "LLM",
-      "연구"
+      "AI"
     ]
   },
   {
     "rank": 3,
-    "title": "a16z의 스타 마틴 카사도(Martin Casado), AI 보안 종말을 두려워하지 말아야 하는 이유에 대해 이야기하다",
-    "summary": "안드레센 호로위츠의 스타 AI 투자자인 마틴 카사도(Martin Casado)는 AI와 관련해 그를 괴롭히는 모든 것(그는 이에 대한 목록을 가지고 있습니다) 중에서 사이버 보안은 그를 두렵게 하지 않는다고 말합니다.",
+    "title": "미 상원, 새로운 반도체 수출 통제안 통과",
+    "summary": "하원은 월요일에 이 법안을 다룰 수 있습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.18",
-    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "date": "2026.12.20",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
     "tags": [
-      "AI",
-      "보안"
+      "반도체"
     ]
   },
   {
     "rank": 4,
-    "title": "PBS 방송국, 50TB의 데이터에 대한 액세스 권한을 상실한 후 \"중요한 교훈\"을 얻다",
-    "summary": "나인 PBS는 클라우드 서비스 제공업체가 연락을 끊은 후 데이터에 액세스할 수 없었습니다.",
-    "source": "Ars Technica",
-    "date": "2026.12.18",
-    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "title": "티모시 샬라메, AI 가드레일에 대한 호소로 SNL 마무리",
+    "summary": "티모시 샬라메는 '새터데이 나이트 라이브'의 네 번째 진행을 욕설과 AI 업계에 대한 호소로 마무리했습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.20",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "tags": [
-      "테크"
+      "AI"
     ]
   },
   {
     "rank": 5,
-    "title": "EFF, Google에 검색에서 AI 비활성화 기능을 모든 사용자에게 제공할 것을 촉구하며 AI 제거 확장 프로그램 출시",
-    "summary": "또한 디지털 권리 단체는 AI가 생성한 요약을 Google과 Bing에서 제거하는 무료 브라우저 확장 프로그램을 도입했습니다.",
+    "title": "a16z의 마틴 카사도(Martin Casado), AI 분야에서 큰 성공을 거두고 자신만의 웨스트월드(Westworld)를 구축하다",
+    "summary": "마틴 카사도(Martin Casado)는 AI에 완전히 몰두한 나머지 웨스트월드에서 영감을 받은 지속적인 세계를 구축하고 있으며, 자신의 집을 그록봇(Grokbot)에 맡기고 '괴짜 과학' 집을 짓도록 하고 있습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.18",
-    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "date": "2026.12.20",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
     "tags": [
-      "AI",
-      "빅테크"
+      "AI"
     ]
   }
 ]
