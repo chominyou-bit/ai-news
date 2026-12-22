@@ -1,57 +1,63 @@
 [
   {
     "rank": 1,
-    "title": "인도에서는 AI의 도움으로 점성술 앱이 데이트 앱을 제쳤습니다.",
-    "summary": "인도에서 점성술 앱 다운로드는 1월부터 11월까지 전년 대비 100% 이상 증가한 반면, 데이팅 앱 다운로드는 15% 감소했습니다.",
+    "title": "마이크로소프트 CEO, AI 랩이 사이버 보안 위기를 초래한 후 이를 통해 수익을 창출하고 있다고 비난",
+    "summary": "사티아 나델라는 지난 일요일 자신의 개인 블로그에 올린 글에서 AI 연구소들이 이러한 상황을 초래했을 뿐만 아니라, 자기가 만든 위기를 이용해 돈을 벌고 있다며 비난했습니다.",
     "source": "TechCrunch",
     "date": "2026.12.21",
-    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
     "tags": [
-      "AI"
+      "AI",
+      "빅테크",
+      "보안"
     ]
   },
   {
     "rank": 2,
-    "title": "'듄' 감독, \"영화에 AI는 없다\"고 밝혀",
-    "summary": "\"인간의 창의성을 대체한다면 문제가 되겠죠.\"",
+    "title": "OpenAI, 사이버 보안 전문가를 위한 모델에 대한 제한 완화",
+    "summary": "기업의 불만에 직면한 OpenAI는 방어자들이 시스템을 더 신속하게 패치할 수 있도록 설계된 새로운 사이버 보안 모델을 출시했습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.20",
-    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "date": "2026.12.21",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
     "tags": [
-      "AI"
+      "LLM",
+      "보안"
     ]
   },
   {
     "rank": 3,
-    "title": "미 상원, 새로운 반도체 수출 통제안 통과",
-    "summary": "하원은 월요일에 이 법안을 다룰 수 있습니다.",
+    "title": "Google, AI 검색 및 트래픽 감소에 대한 블로그 게시물 삭제를 '편집상의 실수'로 돌려",
+    "summary": "회사는 삭제된 Google Cloud 게시물이 너무 광범위하게 작성되었으며 검색 팀의 공식 지침을 반영하지 않았다고 밝혔습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.20",
-    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "date": "2026.12.21",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
     "tags": [
-      "반도체"
+      "AI",
+      "빅테크"
     ]
   },
   {
     "rank": 4,
-    "title": "티모시 샬라메, AI 가드레일에 대한 호소로 SNL 마무리",
-    "summary": "티모시 샬라메는 '새터데이 나이트 라이브'의 네 번째 진행을 욕설과 AI 업계에 대한 호소로 마무리했습니다.",
+    "title": "Anthropic, 향상된 3D 기술을 갖춘 새로운 Sonnet 및 Opus 모델 출시",
+    "summary": "두 모델 모두 가격은 동일하게 유지됩니다.",
     "source": "TechCrunch",
-    "date": "2026.12.20",
-    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "date": "2026.12.21",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
     "tags": [
-      "AI"
+      "LLM"
     ]
   },
   {
     "rank": 5,
-    "title": "a16z의 마틴 카사도(Martin Casado), AI 분야에서 큰 성공을 거두고 자신만의 웨스트월드(Westworld)를 구축하다",
-    "summary": "마틴 카사도(Martin Casado)는 AI에 완전히 몰두한 나머지 웨스트월드에서 영감을 받은 지속적인 세계를 구축하고 있으며, 자신의 집을 그록봇(Grokbot)에 맡기고 '괴짜 과학' 집을 짓도록 하고 있습니다.",
+    "title": "또 다른 AI 직원이 선도적 속도에 대한 우려로 구글을 떠납니다.",
+    "summary": "Google DeepMind의 해석 가능성 연구원인 닐 난다(Neel Nanda)는 AI의 급속한 발전이 우려된다며 사임하고, 기존의 안전 메커니즘이 AI의 급속한 발전을 따라가지 못하고 있기 때문에 정부가 개입하여 최첨단 AI 개발 속도를 늦춰야 한다고 촉구했습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.20",
-    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "date": "2026.12.21",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
     "tags": [
-      "AI"
+      "AI",
+      "빅테크",
+      "연구"
     ]
   }
 ]
