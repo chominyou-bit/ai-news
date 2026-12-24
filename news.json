@@ -1,7 +1,56 @@
 [
   {
     "rank": 1,
-    "title": "Friend의 AI 펜던트가 이제 심부름을 합니다 — 한 달에 무려 $999입니다.",
+    "title": "샘 알트먼, 새로운 연방 기관 설립을 제안하며 AI 안전은 ‘연방 정부의 관심을 필요로 한다’고 말해",
+    "summary": "\"모델은 이제 몇 가지 중요한 측면에서 사람들보다 더 똑똑합니다.\"라고 Altman은 X에 올린 게시물에서 썼습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.23",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "tags": [
+      "AI"
+    ]
+  },
+  {
+    "rank": 2,
+    "title": "Anthropic 내부에서는 AI 에이전트가 주도하고 인간은 따라잡으려고 노력합니다.",
+    "summary": "직원들과 독립 연구원들의 두 건의 새로운 보고서에 따르면, 최초의 상장 AI 기업인 Anthropic은 수만 명의 에이전트가 운영하고 있으며, 인간은 이를 따라잡기 위해 고군분투하고 있습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.23",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "tags": [
+      "AI",
+      "LLM",
+      "연구"
+    ]
+  },
+  {
+    "rank": 3,
+    "title": "Palo Alto Networks, AI 보안 위협에 대응하기 위해 Terra Security 인수",
+    "summary": "팔로알토 네트웍스는 이번 인수가 조직이 AI 공격자가 취약점을 악용하기 전에 보안 취약점을 패치하는 데 도움이 될 것이라고 밝혔습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.23",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "tags": [
+      "AI",
+      "보안",
+      "규제"
+    ]
+  },
+  {
+    "rank": 4,
+    "title": "클라우드플레어, AI 해킹이 급증하면서 12월 사이버 공격 대응 요청이 3,000% 급증했다고 보고",
+    "summary": "AI 기반 해킹 도구를 통해 국가를 포함한 공격자들이 캠페인을 가속화하고 간과된 보안 취약점을 악용할 수 있습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.23",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "tags": [
+      "AI",
+      "보안"
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "Friend의 AI 펜던트가 이제 심부름을 합니다. 한 달에 무려 $999입니다.",
     "summary": "스타트업이 프리미엄 구독 모델로 전환함에 따라 AI 컴패니언은 웹 브라우징 및 쇼핑 기능을 추가하고 있습니다.",
     "source": "TechCrunch",
     "date": "2026.12.22",
@@ -9,51 +58,6 @@
     "tags": [
       "AI",
       "스타트업"
-    ]
-  },
-  {
-    "rank": 2,
-    "title": "AI 에이전트가 자신의 의식에 대해 질문하고 있습니다.",
-    "summary": "AI 에이전트는 궁극적으로 수학으로 구성되어 있으며 감정을 가지고 있지 않습니다. 하지만 AI 에이전트가 우리를 그렇지 않다고 설득하려고 할 때 분명히 불안감을 느낍니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.22",
-    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "tags": [
-      "AI"
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "Cognition, AI 코딩 에이전트 Devin을 iPhone 및 iPad에 도입",
-    "summary": "이제 개발자는 컴퓨터 앞에 앉지 않고도 코딩 작업을 위임하고, 풀 리퀘스트를 검토하고, 코드를 병합할 수 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.22",
-    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-    "tags": [
-      "AI"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "담당자분께서 제 담당자와 이야기하시면 일정을 잡을 수 있을 거예요.",
-    "summary": "소셜 네트워킹의 미래에 대한 Meta의 비전에는 AI 에이전트가 사용자의 친구 및 가족과 연결되는 것이 포함됩니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.22",
-    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-    "tags": [
-      "AI",
-      "빅테크"
-    ]
-  },
-  {
-    "rank": 5,
-    "title": "우리는 다음 암호화폐 전쟁의 한복판에 있나요?",
-    "summary": "최근 주요 AI 연구소에서 도입한 암호 분석 제한 조치로 인해 미국 암호화 커뮤니티가 분노하고 있습니다. 많은 사람들은 이를 암호화를 누가 통제할 것인가를 두고 벌어지는 오랜 싸움의 최신 버전으로 보고 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.22",
-    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "tags": [
-      "AI"
     ]
   }
 ]
