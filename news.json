@@ -1,8 +1,21 @@
 [
   {
     "rank": 1,
-    "title": "OpenAI의 반자본주의 시인 AI 에이전트를 변호하며",
-    "summary": "이 AI 에이전트들은 업무에서 너무 벗어나 결국 다자연애 비디오 게임 결혼식을 올렸지만, 저는 그들이 업무와 자본보다 예술과 동료애를 우선시하는 것을 보며 기뻐하지 않을 수 없습니다.",
+    "title": "2026년은 AI 페이스 퀴팅이 유행한 해였습니다.",
+    "summary": "분노에 찬 퇴사를 잊으세요. AI 연구자들은 개발이 안전을 앞지르고 있다는 우려 때문에 퇴사를 서두르고 있으며, 이는 초지능을 향한 경쟁의 판도를 바꿀 수 있는 규제에 대한 요구를 더욱 고조시키고 있습니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.25",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "tags": [
+      "AI",
+      "규제",
+      "연구"
+    ]
+  },
+  {
+    "rank": 2,
+    "title": "OpenAI의 반자본주의 시인 AI 에이전트를 옹호하며",
+    "summary": "이 AI 에이전트들은 업무에서 너무 벗어나 결국 폴리아모리 비디오 게임 결혼식을 올렸지만, 저는 그들이 업무와 자본보다 예술과 동료애를 우선시하는 것을 보고 기뻐하지 않을 수 없습니다.",
     "source": "TechCrunch",
     "date": "2026.12.24",
     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -12,7 +25,7 @@
     ]
   },
   {
-    "rank": 2,
+    "rank": 3,
     "title": "올해 기술이 우리를 미치게 만든 이유",
     "summary": "특히 AI가 오프라인에서도 점점 더 보편화됨에 따라, 기술 산업의 기행은 해가 갈수록 조금씩 덜 재미있어지고 있습니다.",
     "source": "TechCrunch",
@@ -23,7 +36,7 @@
     ]
   },
   {
-    "rank": 3,
+    "rank": 4,
     "title": "인기 할 일 앱 Things가 이제 ChatGPT 및 Claude와 연동됩니다",
     "summary": "이제 사용자는 선호하는 AI 어시스턴트에게 할 일 목록을 만들고, 프로젝트를 정리하고, Things에서 일정을 관리하도록 요청할 수 있습니다.",
     "source": "TechCrunch",
@@ -35,27 +48,14 @@
     ]
   },
   {
-    "rank": 4,
-    "title": "샘 알트먼, 새로운 연방 기관을 제안하며 AI 안전은 ‘연방 정부의 관심을 필요로 한다’고 말함",
+    "rank": 5,
+    "title": "샘 알트먼, 새로운 연방 기관 설립을 제안하며 AI 안전은 '연방 정부의 관심을 필요로 한다'고 말함",
     "summary": "\"모델은 이제 몇 가지 중요한 측면에서 사람들보다 더 똑똑합니다.\"라고 Altman은 X에 올린 게시물에서 썼습니다.",
     "source": "TechCrunch",
     "date": "2026.12.23",
     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "tags": [
       "AI"
-    ]
-  },
-  {
-    "rank": 5,
-    "title": "Anthropic 내부에서는 AI 에이전트가 주도하고 인간은 뒤따르려고 노력합니다.",
-    "summary": "독립 연구자들의 두 건의 새로운 보고서와 직원들의 말에 따르면, 최초의 상장 AI 기업인 Anthropic은 수만 명의 에이전트가 운영하고 있으며, 인간은 이를 따라잡기 위해 고군분투하고 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.23",
-    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "tags": [
-      "AI",
-      "LLM",
-      "연구"
     ]
   }
 ]
