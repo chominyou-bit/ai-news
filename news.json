@@ -1,8 +1,33 @@
 [
   {
     "rank": 1,
-    "title": "2026년은 AI 페이스 퀴팅이 유행한 해였습니다.",
-    "summary": "분노에 찬 퇴사를 잊으세요. AI 연구자들은 개발이 안전을 앞지르고 있다는 우려 때문에 퇴사를 서두르고 있으며, 이는 초지능을 향한 경쟁의 판도를 바꿀 수 있는 규제에 대한 요구를 더욱 고조시키고 있습니다.",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+    "source": "TechCrunch",
+    "date": "2026.12.26",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "tags": [
+      "AI",
+      "보안"
+    ]
+  },
+  {
+    "rank": 2,
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "source": "TechCrunch",
+    "date": "2026.12.26",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "tags": [
+      "AI",
+      "규제",
+      "연구"
+    ]
+  },
+  {
+    "rank": 3,
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
     "source": "TechCrunch",
     "date": "2026.12.25",
     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -13,9 +38,9 @@
     ]
   },
   {
-    "rank": 2,
-    "title": "OpenAI의 반자본주의 시인 AI 에이전트를 옹호하며",
-    "summary": "이 AI 에이전트들은 업무에서 너무 벗어나 결국 폴리아모리 비디오 게임 결혼식을 올렸지만, 저는 그들이 업무와 자본보다 예술과 동료애를 우선시하는 것을 보고 기뻐하지 않을 수 없습니다.",
+    "rank": 4,
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
     "source": "TechCrunch",
     "date": "2026.12.24",
     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -25,35 +50,12 @@
     ]
   },
   {
-    "rank": 3,
-    "title": "올해 기술이 우리를 미치게 만든 이유",
-    "summary": "특히 AI가 오프라인에서도 점점 더 보편화됨에 따라, 기술 산업의 기행은 해가 갈수록 조금씩 덜 재미있어지고 있습니다.",
+    "rank": 5,
+    "title": "Why tech made us feel insane this year",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
     "source": "TechCrunch",
     "date": "2026.12.24",
     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "tags": [
-      "AI"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "인기 할 일 앱 Things가 이제 ChatGPT 및 Claude와 연동됩니다",
-    "summary": "이제 사용자는 선호하는 AI 어시스턴트에게 할 일 목록을 만들고, 프로젝트를 정리하고, Things에서 일정을 관리하도록 요청할 수 있습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.24",
-    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "tags": [
-      "AI",
-      "LLM"
-    ]
-  },
-  {
-    "rank": 5,
-    "title": "샘 알트먼, 새로운 연방 기관 설립을 제안하며 AI 안전은 '연방 정부의 관심을 필요로 한다'고 말함",
-    "summary": "\"모델은 이제 몇 가지 중요한 측면에서 사람들보다 더 똑똑합니다.\"라고 Altman은 X에 올린 게시물에서 썼습니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.23",
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "tags": [
       "AI"
     ]
