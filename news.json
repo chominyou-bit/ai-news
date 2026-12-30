@@ -1,62 +1,62 @@
 [
   {
     "rank": 1,
-    "title": "2027년 AI가 근로자들에게 선사할 선물은 패치해야 할 보안 취약점이 더 많아진다는 것일 수 있습니다.",
-    "summary": "AI는 아직 일자리 종말을 가져오지 않았지만, 건설 작업을 창출하고 잠재적으로 사이버 위협으로부터 방어할 인력에 대한 수요를 늘리는 동시에 주니어 프로그래머를 압박하고 있습니다.",
+    "title": "Meta는 AI에 대해 긍정적인 이야기를 전해왔지만, 비공개적으로는 AI 최고 책임자가 다른 그림을 그렸습니다.",
+    "summary": "더 이상 개인적인 것이 없다고 생각하신다면, 알렉산더 왕(Alexandr Wang)에게 오늘 하루가 어땠는지 물어보세요.",
     "source": "TechCrunch",
-    "date": "2026.12.28",
-    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "date": "2026.12.30",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "tags": [
       "AI",
-      "보안"
+      "빅테크"
     ]
   },
   {
     "rank": 2,
-    "title": "단어 추측 게임이 AI를 통제할 수 있을까요?",
-    "summary": "퍼플렉시티는 최첨단 AI 모델의 성능을 정확하게 측정할 수 있는 방법을 제공하지만, 이는 생각만큼 간단하지 않습니다.",
+    "title": "우리가 발굴하고, 집요하게 파헤치고, 공개한 내용: 2026년 최고의 특종 보도",
+    "summary": "다음은 사이버 보안 및 방위, AI, 전기차 및 자율주행차, 벤처캐피탈, 기후 기술을 다룬 저희가 좋아하는 기사 목록입니다.",
     "source": "TechCrunch",
-    "date": "2026.12.28",
-    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "date": "2026.12.29",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "tags": [
-      "AI"
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "OpenAI가 로드맵을 발표할 때: 2027년 AI 창업자를 위한 5가지 교훈",
-    "summary": "OpenAI와 Anthropic이 새로운 시장으로 진출함에 따라, 벤처 캐피털리스트와 두 명의 기술 경영진이 2027년에 경쟁력을 유지하고 성공하고자 하는 AI 스타트업 창업자들을 위한 5가지 교훈을 공유합니다.",
-    "source": "TechCrunch",
-    "date": "2026.12.28",
-    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "tags": [
-      "AI",
-      "LLM",
-      "스타트업"
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "2026년은 AI가 보안을 영원히 바꾼 해였습니다.",
-    "summary": "오늘날의 보안 체계에서 AI의 역할에 대한 장점, 단점 및 과장.",
-    "source": "Ars Technica",
-    "date": "2026.12.28",
-    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-    "tags": [
-      "AI",
+      "로보틱스",
+      "스타트업",
       "보안"
     ]
   },
   {
-    "rank": 5,
-    "title": "트럼프, 공화당에 반도체 수출 법안이 대만 공격을 '불가피하게' 만들 것이라고 경고",
-    "summary": "도널드 트럼프 전 대통령을 대신해 발송된 메시지가 의회 공화당 의원들에게 새로운 반도체 수출 통제가 \"말 그대로 제3차 세계대전으로 이어질 수 있다\"고 경고한 것으로 알려졌습니다.",
+    "rank": 3,
+    "title": "XPeng CEO, 휴머노이드 로봇이 자동차보다 더 수익성이 높을 수 있다고 밝힘",
+    "summary": "XPeng의 창립자이자 CEO인 허샤오펑은 TechCrunch와의 인터뷰에서 향후 3~4년 내에 회사의 휴머노이드 로봇 사업이 자동차 사업보다 더 많은 수익을 창출할 것으로 기대한다고 밝혔습니다.",
     "source": "TechCrunch",
-    "date": "2026.12.27",
-    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "date": "2026.12.29",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
     "tags": [
-      "반도체",
-      "규제"
+      "로보틱스"
+    ]
+  },
+  {
+    "rank": 4,
+    "title": "AI 랩부터 로봇까지, 2023년 이후 엔비디아의 최대 스타트업 투자",
+    "summary": "지난 몇 년 동안 Nvidia는 급증한 자금을 활용하여 100개 이상의 AI 스타트업에 투자했습니다. 다음은 반도체 대기업의 최대 투자 내역입니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.29",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "tags": [
+      "AI",
+      "로보틱스",
+      "반도체"
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "2027년에는 AI 사용 비용이 저렴해지고 구축 비용이 높아질 것입니다.",
+    "summary": "AI 투자자와 창업자는 2027년에 지능형 기술이 저렴해지고, 인프라가 통합되며, 선도적 연구소의 가격 결정력이 압박을 받을 것으로 예측합니다. 이는 AI 기업의 경쟁 방식과 투자자의 투자처를 변화시킬 것입니다.",
+    "source": "TechCrunch",
+    "date": "2026.12.29",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "tags": [
+      "AI"
     ]
   }
 ]
